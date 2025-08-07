@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+*.pyc
+__pycache__/
+
+# Build outputs
+*.apk
+*.ipa
+build/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# API keys and secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Model files (large binaries)
+*.onnx
+*.mlmodel
+*.tflite
+*.pb
